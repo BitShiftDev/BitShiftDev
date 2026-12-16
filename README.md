@@ -97,13 +97,19 @@ Projects I'm currently building in private. They will go public once they're rea
 
 A native desktop client for **Linux** that brings **mail, calendar and contacts** of a Microsoft 365 account into one fast, focused app. It will cover the everyday essentials: reading and writing mail with conversation view, address suggestions and attachments, a week calendar with invitations, and a contact list. It also comes with a dark theme and a demo mode for trying out the UI without an account. Built with a Rust core (Tauri 2) and an Angular front end.
 
-### 🖼️ slidesHTML
+### 🖼️ SlideHTML
 
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri_2-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-A tool for creating **presentations as plain HTML**. Instead of a heavyweight slide editor, slides are written as simple web pages that run in any browser, can be versioned with Git and exported or shared easily. The goal is a lightweight, developer-friendly way to build clean, good-looking slide decks.
+A **presentation editor** for the desktop whose file format is a **single, self-contained HTML file**. Double-click the file and it opens as a slide deck in any browser, no software required. The editor reads the very same file back without losing anything, so presentations stay easy to share, archive and version with Git.
+
+- **Editor:** slide sorter with live thumbnails, drag & drop, move/scale/rotate, text, shapes and images, speaker notes, autosave and PDF export
+- **Player:** a tiny embedded runtime (~16 KB) with keyboard, touch and remote control, animations, transitions and a presenter view with notes and timer
+- **Desktop app:** a Rust core (Tauri 2) with native file dialogs, safe saving and file associations on Windows, macOS and Linux
 
 ## 📫 Get in touch
 
