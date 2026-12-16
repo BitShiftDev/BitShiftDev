@@ -16,30 +16,48 @@ Hi, I'm **BitShiftDev**, a developer who likes understanding how things work fro
 
 ```ts
 const bitShiftDev = {
-  focus:      ["clean code", "automation", "developer tooling"],
-  learning:   ["system design", "low-level fundamentals"],
-  workingStyle: "small commits, readable code, tests where they matter",
-  funFact:    1 << 5, // 32, one shift away from a good idea
+  mainLanguages: ["Java", "TypeScript", "JavaScript"],
+  frameworks:    ["Angular"],
+  focus:         ["developer tooling", "desktop apps", "clean code"],
+  workingStyle:  "small commits, readable code, tests where they matter",
+  funFact:       1 << 5, // 32, one shift away from a good idea
 };
 ```
 
-- 🔭 Building and refining side projects in the open
-- 🌱 Constantly learning, from bits and bytes up to architecture
+- ☕ Java is my home turf: tooling, desktop apps and build infrastructure
+- 🅰️ Angular, TypeScript and JavaScript for everything that runs in a browser or on the desktop
+- 🔭 Currently working on [**Maven Detective**](https://github.com/BitShiftDev/maven-detective) and [**Mycel**](https://github.com/BitShiftDev/mycel)
 - 🤝 Open to feedback, ideas and collaboration
-- 💬 Ask me about anything in my repositories
 
 ## 🛠️ Tech & tools
 
+**Languages**
+
 <p>
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white">
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
-  <img alt="Markdown" src="https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white">
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
 </p>
 
-> Add your languages and frameworks here, e.g. `TypeScript`, `Python`, `Rust`, `Angular`.
-> Badges can be generated at [shields.io](https://shields.io) or [simpleicons.org](https://simpleicons.org).
+**Frameworks & build tools**
+
+<p>
+  <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white">
+  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
+</p>
+
+**Tools & platforms**
+
+<p>
+  <img alt="IntelliJ IDEA" src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white">
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black">
+</p>
 
 ## 📊 GitHub stats
 
@@ -50,11 +68,20 @@ const bitShiftDev = {
 
 ## 📌 Featured projects
 
-Pinned repositories are shown at the top of my [profile](https://github.com/BitShiftDev). A short overview of what I'm working on:
+### 🕵️ [Maven Detective](https://github.com/BitShiftDev/maven-detective)
 
-| Project | Description |
-| ------- | ----------- |
-| _coming soon_ | New projects will be listed here as they ship. |
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![IntelliJ Plugin](https://img.shields.io/badge/IntelliJ_Plugin-000000?style=flat-square&logo=intellijidea&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+
+An IntelliJ IDEA plugin, Maven extension and CLI that explains **why a Maven build failed**. It turns hundreds of log lines into one sentence of cause, the evidence behind it and a one-click fix. It also ships a dependency X-ray (*Why this version?*, conflicts, duplicate classes, upgrade simulator) and runs on a dependency-free Java 8 core, so the same diagnosis works in the IDE, the terminal and CI. Available on the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36131).
+
+### 🍄 [Mycel](https://github.com/BitShiftDev/mycel)
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+A free, open-source (MPL 2.0) desktop app for Markdown notes. It opens existing Obsidian vaults unchanged and runs community plugins through its own compatibility layer. It offers a live-preview editor, graph view, canvas, backlinks and full-text search, and needs no account or external server. Currently in the run-up to a public beta.
 
 ## 🔢 Why "BitShift"?
 
