@@ -84,6 +84,27 @@ An IntelliJ IDEA plugin, Maven extension and CLI that explains **why a Maven bui
 
 A free, open-source (MPL 2.0) desktop app for Markdown notes. It opens existing Obsidian vaults unchanged and runs community plugins through its own compatibility layer. It offers a live-preview editor, graph view, canvas, backlinks and full-text search, and needs no account or external server. Currently in the run-up to a public beta.
 
+## 🚧 Coming soon
+
+Projects I'm currently building in private. They will go public once they're ready.
+
+### 📬 Daylane
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri_2-24C8DB?style=flat-square&logo=tauri&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+A native desktop client for **Linux** that brings **mail, calendar and contacts** of a Microsoft 365 account into one fast, focused app. It will cover the everyday essentials: reading and writing mail with conversation view, address suggestions and attachments, a week calendar with invitations, and a contact list. It also comes with a dark theme and a demo mode for trying out the UI without an account. Built with a Rust core (Tauri 2) and an Angular front end.
+
+### 🖼️ slidesHTML
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+A tool for creating **presentations as plain HTML**. Instead of a heavyweight slide editor, slides are written as simple web pages that run in any browser, can be versioned with Git and exported or shared easily. The goal is a lightweight, developer-friendly way to build clean, good-looking slide decks.
+
 ## 📫 Get in touch
 
 - 🐙 GitHub: [@BitShiftDev](https://github.com/BitShiftDev)
