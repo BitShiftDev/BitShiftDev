@@ -12,12 +12,12 @@
 
 ## 👋 About me
 
-Hi, I'm **BitShiftDev**, a developer who likes understanding how things work from the lowest level up, and building clean, practical software on top of that knowledge.
+Hi, I'm **Timo Mielek** (aka **BitShiftDev**), a software developer in a dual study programme in **Business Informatics** (*Wirtschaftsinformatik*). I like understanding how things work from the lowest level up, and building clean, practical software on top of that knowledge.
 
 ```ts
 const bitShiftDev = {
   mainLanguages: ["Java", "TypeScript", "JavaScript"],
-  frameworks:    ["Angular"],
+  frameworks:    ["Angular", "Jakarta EE"],
   focus:         ["developer tooling", "desktop apps", "clean code"],
   workingStyle:  "small commits, readable code, tests where they matter",
   funFact:       1 << 5, // 32, one shift away from a good idea
@@ -45,6 +45,7 @@ const bitShiftDev = {
 
 <p>
   <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white">
+  <img alt="Jakarta EE" src="https://img.shields.io/badge/Jakarta_EE-F9A03C?style=flat-square&logo=eclipseide&logoColor=white">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white">
   <img alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white">
   <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
@@ -82,21 +83,6 @@ An IntelliJ IDEA plugin, Maven extension and CLI that explains **why a Maven bui
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 A free, open-source (MPL 2.0) desktop app for Markdown notes. It opens existing Obsidian vaults unchanged and runs community plugins through its own compatibility layer. It offers a live-preview editor, graph view, canvas, backlinks and full-text search, and needs no account or external server. Currently in the run-up to a public beta.
-
-## 🔢 Why "BitShift"?
-
-A bit shift moves every bit of a number by a fixed number of positions. Shifting left by *n* multiplies by 2ⁿ, which is the same idea I apply to my work: small, deliberate steps that multiply into something bigger.
-
-```
-1 << 0 =   1   (00000001)
-1 << 1 =   2   (00000010)
-1 << 2 =   4   (00000100)
-1 << 3 =   8   (00001000)
-1 << 4 =  16   (00010000)
-1 << 5 =  32   (00100000)
-1 << 6 =  64   (01000000)
-1 << 7 = 128   (10000000)
-```
 
 ## 📫 Get in touch
 
