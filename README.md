@@ -16,8 +16,8 @@ Hi, I'm **Timo Mielek** (aka **BitShiftDev**), a software developer in a dual st
 
 ```ts
 const bitShiftDev = {
-  mainLanguages: ["Java", "TypeScript", "JavaScript"],
-  frameworks:    ["Angular", "Jakarta EE"],
+  mainLanguages: ["Java", "TypeScript", "JavaScript", "Rust"],
+  frameworks:    ["Angular", "Jakarta EE", "Tauri", "Electron"],
   focus:         ["developer tooling", "desktop apps", "clean code"],
   workingStyle:  "small commits, readable code, tests where they matter",
   funFact:       1 << 5, // 32, one shift away from a good idea
@@ -26,7 +26,8 @@ const bitShiftDev = {
 
 - ☕ Java is my home turf: tooling, desktop apps and build infrastructure
 - 🅰️ Angular, TypeScript and JavaScript for everything that runs in a browser or on the desktop
-- 🔭 Currently working on [**Maven Detective**](https://github.com/BitShiftDev/maven-detective) and [**Mycel**](https://github.com/BitShiftDev/mycel)
+- 🦀 Rust and Tauri for fast, native desktop apps
+- 🔭 Currently working on [**Maven Detective**](https://github.com/BitShiftDev/maven-detective), [**Mycel**](https://github.com/BitShiftDev/mycel) and [**Daylane**](https://github.com/BitShiftDev/daylane)
 - 🤝 Open to feedback, ideas and collaboration
 
 ## 🛠️ Tech & tools
@@ -37,6 +38,7 @@ const bitShiftDev = {
   <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
   <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white">
   <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
   <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white">
 </p>
@@ -46,6 +48,8 @@ const bitShiftDev = {
 <p>
   <img alt="Angular" src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white">
   <img alt="Jakarta EE" src="https://img.shields.io/badge/Jakarta_EE-F9A03C?style=flat-square&logo=eclipseide&logoColor=white">
+  <img alt="Tauri" src="https://img.shields.io/badge/Tauri_2-24C8DB?style=flat-square&logo=tauri&logoColor=white">
+  <img alt="Electron" src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white">
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white">
   <img alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white">
   <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white">
@@ -74,28 +78,44 @@ const bitShiftDev = {
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![IntelliJ Plugin](https://img.shields.io/badge/IntelliJ_Plugin-000000?style=flat-square&logo=intellijidea&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
+[![Latest release](https://img.shields.io/github/v/release/BitShiftDev/maven-detective?style=flat-square&label=release&color=7C8BFB)](https://github.com/BitShiftDev/maven-detective/releases)
+[![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/36131?style=flat-square&label=Marketplace&logo=jetbrains&color=5EA1FE)](https://plugins.jetbrains.com/plugin/36131)
 
-An IntelliJ IDEA plugin, Maven extension and CLI that explains **why a Maven build failed**. It turns hundreds of log lines into one sentence of cause, the evidence behind it and a one-click fix. It also ships a dependency X-ray (*Why this version?*, conflicts, duplicate classes, upgrade simulator) and runs on a dependency-free Java 8 core, so the same diagnosis works in the IDE, the terminal and CI. Available on the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36131).
+An IntelliJ IDEA plugin, Maven core extension and CLI that explains **why a Maven build failed**. It turns hundreds of log lines into one sentence of cause, the evidence behind it and a one-click fix, with every `pom.xml` change shown as a diff first.
+
+- **What changed?** Every green build becomes the reference, so a failing build shows exactly what changed since: JDK, Maven, profiles, parent, plugins and dependencies
+- **Dependency X-ray:** *Why this version?*, conflicts across modules, duplicate classes, dead exclusions, unused and undeclared dependencies, plus an upgrade simulator
+- **Same brain everywhere:** a dependency-free Java 8 core gives the same diagnosis in the IDE, the terminal and CI, in English and German
+
+Apache 2.0 licensed and available on the [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36131) (IntelliJ IDEA 2025.3+).
 
 ### 🍄 [Mycel](https://github.com/BitShiftDev/mycel)
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Beta](https://img.shields.io/badge/status-beta_0.1.0--beta.1-a371f7?style=flat-square)
 
-A free, open-source (MPL 2.0) desktop app for Markdown notes. It opens existing Obsidian vaults unchanged and runs community plugins through its own compatibility layer. It offers a live-preview editor, graph view, canvas, backlinks and full-text search, and needs no account or external server. Currently in the run-up to a public beta.
+A free, open-source (MPL 2.0) desktop app for Markdown notes. It opens existing Obsidian vaults unchanged and runs community plugins through its own compatibility layer: 91 of the 100 most downloaded plugins pass the test. It offers a live-preview editor, graph view, canvas, bases, PDF, formulas and diagrams, and runs fully local without an account, cloud or even a network. The **public beta is out**: [download it](https://github.com/BitShiftDev/mycel/releases) for Windows, macOS and Linux.
 
-## 🚧 Coming soon
-
-Projects I'm currently building in private. They will go public once they're ready.
-
-### 📬 Daylane
+### 📬 [Daylane](https://github.com/BitShiftDev/daylane)
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![Tauri](https://img.shields.io/badge/Tauri_2-24C8DB?style=flat-square&logo=tauri&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular_22-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-A native desktop client for **Linux** that brings **mail, calendar and contacts** of a Microsoft 365 account into one fast, focused app. It will cover the everyday essentials: reading and writing mail with conversation view, address suggestions and attachments, a week calendar with invitations, and a contact list. It also comes with a dark theme and a demo mode for trying out the UI without an account. Built with a Rust core (Tauri 2) and an Angular front end.
+A native desktop client for **Linux** that brings **mail, calendar and contacts** of a Microsoft 365 account into one fast, focused app. Free software under GPL-3.0-or-later.
+
+- **Mail:** conversations, safe HTML view, drafts, attachments, local and server-side search
+- **Calendar & contacts:** day, week and month view, invitations, recurring events, reminders, address suggestions while writing
+- **Offline & encrypted:** synced data stays readable offline, changes wait in an outbox, and the local copy lives in an SQLCipher database
+- **No own server, no telemetry:** Daylane only talks to Microsoft Entra ID and Microsoft Graph
+
+Packages for `.deb`, `.rpm` and AppImage are on the [releases page](https://github.com/BitShiftDev/daylane/releases), each with checksums, SBOM and build provenance.
+
+## 🚧 Coming soon
+
+A project I'm currently building in private. It will go public once it's ready.
 
 ### 🖼️ SlideHTML
 
