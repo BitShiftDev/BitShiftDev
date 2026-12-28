@@ -79,19 +79,19 @@ Details, screenshots and small demos to try are on [**bitshiftdev.de**](https://
 
 Tells you why your Maven build is red, in IntelliJ IDEA, in the terminal and in CI.
 
-[![Release](https://img.shields.io/github/v/release/BitShiftDev/maven-detective?style=flat-square&label=release&color=7C8BFB)](https://github.com/BitShiftDev/maven-detective/releases/latest) [Website](https://bitshiftdev.de/en/maven-detective) · [Code](https://github.com/BitShiftDev/maven-detective) · [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36131)
+[![Release](https://img.shields.io/github/v/release/BitShiftDev/maven-detective?style=flat-square&label=release&color=7C8BFB)](https://github.com/BitShiftDev/maven-detective/releases/latest) [![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fbitshiftdev.de%2Fdownloads%2Fmaven-detective.json&style=flat-square)](https://plugins.jetbrains.com/plugin/36131) [Website](https://bitshiftdev.de/en/maven-detective) · [Code](https://github.com/BitShiftDev/maven-detective) · [JetBrains Marketplace](https://plugins.jetbrains.com/plugin/36131)
 
 ### 🍄 [Mycel](https://bitshiftdev.de/en/mycel)
 
 The open-source notes app that opens your Obsidian vault, for Windows, macOS and Linux.
 
-[![Release](https://img.shields.io/github/v/release/BitShiftDev/mycel?style=flat-square&label=release&color=7C8BFB)](https://github.com/BitShiftDev/mycel/releases/latest) [Website](https://bitshiftdev.de/en/mycel) · [Code](https://github.com/BitShiftDev/mycel)
+[![Release](https://img.shields.io/github/v/release/BitShiftDev/mycel?style=flat-square&label=release&color=7C8BFB)](https://github.com/BitShiftDev/mycel/releases/latest) [![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fbitshiftdev.de%2Fdownloads%2Fmycel.json&style=flat-square)](https://github.com/BitShiftDev/mycel/releases) [Website](https://bitshiftdev.de/en/mycel) · [Code](https://github.com/BitShiftDev/mycel)
 
 ### 📬 [Daylane](https://bitshiftdev.de/en/daylane)
 
 Mail and appointments in one shared lane: a Microsoft 365 client for Linux.
 
-[![Release](https://img.shields.io/github/v/release/BitShiftDev/daylane?style=flat-square&label=release&color=7C8BFB)](https://github.com/BitShiftDev/daylane/releases/latest) [Website](https://bitshiftdev.de/en/daylane) · [Code](https://github.com/BitShiftDev/daylane)
+[![Release](https://img.shields.io/github/v/release/BitShiftDev/daylane?style=flat-square&label=release&color=7C8BFB)](https://github.com/BitShiftDev/daylane/releases/latest) [![Downloads](https://img.shields.io/endpoint?url=https%3A%2F%2Fbitshiftdev.de%2Fdownloads%2Fdaylane.json&style=flat-square)](https://github.com/BitShiftDev/daylane/releases) [Website](https://bitshiftdev.de/en/daylane) · [Code](https://github.com/BitShiftDev/daylane)
 
 ### 🖼️ [SlideHTML](https://bitshiftdev.de/en/slidehtml)
 
